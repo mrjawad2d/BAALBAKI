@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AL BAALBAKI – Menu</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Urbanist:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Hero Header -->
+<header>
+<h1>AL BAALBAKI</h1>
+<p>One of the Best Mano2oosheh You Will Ever Taste.</p>
+<button class="home-btn" onclick="scrollToTop()">Home</button>
+</header>
+
+<!-- Search -->
+<div class="search-container">
+<input type="text" id="searchInput" placeholder="🔍 Search our dishes..." onkeyup="filterMenu()" />
+</div>
+
+<!-- Menu Grid -->
+<section class="menu" id="menuList">
+<div class="menu-item">
+<h3>ZAATAR</h3>
+<p class="price">AADE      50,000 L.L</p>
+<p class="price">MASHROOHA 60,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>ZAATAR BALADI</h3>
+<p class="price">AADE      70,000 L.L</p>
+<p class="price">MASHROOHA 80,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>NOS BNOS</h3>
+<p class="price">AADE      100,000 L.L</p>
+<p class="price">MASHROOHA 12O,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>ZAATAR KHODRA</h3>
+<p class="price">AADE      100,000 L.L</p>
+<p class="price">MASHROOHA 12O,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>JEBNE</h3>
+<p class="price">AADE      150,000 L.L</p>
+<p class="price">MASHROOHA 180,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>JEBNE W SOJOK</h3>
+<p class="price">AADE      200,000 L.L</p>
+<p class="price">MASHROOHA 250,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>JEBNE W MARTADELLA</h3>
+<p class="price">AADE      200,000 L.L</p>
+<p class="price">MASHROOHA 250,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>JEBNE W KHODRA</h3>
+<p class="price">AADE      180,000 L.L</p>
+<p class="price">MASHROOHA 220,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>NOS BNOS W KHODRA</h3>
+<p class="price">AADE      130,000 L.L</p>
+<p class="price">MASHROOHA 150,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>JEBNE W ZAYTOUN</h3>
+<p class="price">AADE      170,000 L.L</p>
+<p class="price">MASHROOHA 200,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>JEBNE W DORA</h3>
+<p class="price">AADE      170,000 L.L</p>
+<p class="price">MASHROOHA 200,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>JEBNE W PEPPERONI</h3>
+<p class="price">AADE      200,000 L.L</p>
+<p class="price">MASHROOHA 250,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>BANADORA W BASAL</h3>
+<p class="price">AADE      100,000 L.L</p>
+<p class="price">MASHROOHA 120,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>BANADORA W BASAL W JEBNE</h3>
+<p class="price">AADE      150,000 L.L</p>
+<p class="price">MASHROOHA 200,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>KESHEK</h3>
+<p class="price">AADE      120,000 L.L</p>
+<p class="price">MASHROOHA 150,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>KESHEK W JEBNE</h3>
+<p class="price">AADE      200,000 L.L</p>
+<p class="price">MASHROOHA 250,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>LAHME BAAJEEN</h3>
+<p class="price">AADE      150,000 L.L</p>
+<p class="price">MASHROOHA 200,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>LAHME BAAJEEN W JEBNE</h3>
+<p class="price">AADE      200,000 L.L</p>
+<p class="price">MASHROOHA 250,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>LAHME W BASAL</h3>
+<p class="price">AADE      180,000 L.L</p>
+<p class="price">MASHROOHA 250,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>R8EEF JEBNE W MOZZERELLA</h3>
+<p class="price">170,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>R8EEF JEBNE W MARTADELLA</h3>
+<p class="price">220,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>R8EEF JEBNE W SOJOK</h3>
+<p class="price"></p>220,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>R8EEF JEBNE W PEPPERONI</h3>
+<p class="price">220,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>R8EEF JEBNE W ZAATAR</h3>
+<p class="price">200,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>R8EEF JEBNE W ZAATAR طبقتين</h3>
+<p class="price">250,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>PIZZA SOJOK</h3>
+<p class="price">SMALL 300,000 L.L</p>
+<p class="price">MEDIUM 400,000 L.L</p>
+<p class="price">LARGE 500,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>PIZZA MARTADELLA</h3>
+<p class="price">SMALL 300,000 L.L</p>
+<p class="price">MEDIUM 400,000 L.L</p>
+<p class="price">LARGE 500,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>PIZZA KHODRA</h3>
+<p class="price">SMALL 250,000 L.L</p>
+<p class="price">MEDIUM 350,000 L.L</p>
+<p class="price">LARGE 450,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>PIZZA PEPPERONI</h3>
+<p class="price">SMALL 300,000 L.L</p>
+<p class="price">MEDIUM 400,000 L.L</p>
+<p class="price">LARGE 500,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>PIZZA MERGERETTA</h3>
+<p class="price">SMALL 250,000 L.L</p>
+<p class="price">MEDIUM 350,000 L.L</p>
+<p class="price">LARGE 450,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>دزينة لحمة بعجين</h3>
+<p class="price">300,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>دزينة بيتزا</h3>
+<p class="price">400,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>دزينة بيتزا مشكلة</h3>
+<p class="price">350,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>فطيرة جبنة</h3>
+<p class="price">100,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>فطيرة جبنة مع مرتديلا</h3>
+<p class="price">150,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>فطيرة جبنة مع سجق</h3>
+<p class="price">150,000 L.L</p>
+</div>
+<div class="menu-item">
+<h3>فطيرة جبنة مع بيبيروني</h3>
+<p class="price">150,000 L.L</p>
+</div>
+</section>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/96170602559" class="whatsapp-btn" target="_blank" title="Chat with us on WhatsApp">💬</a>
+
+<!-- External JS -->
+<script src="script.js"></script>
+</body>
+</html>
